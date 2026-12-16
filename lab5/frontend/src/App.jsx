@@ -3,14 +3,17 @@ import MyButton from "./components/MyButton";
 import ProductList from "./components/ProductList";
 
 function App() {
-  return (
-    <>
-      <h2>List of Books</h2>
-      <MyButton />
-      {/* <BookList /> */}
-      <ProductList/>
-    </>
-  );
+    return (
+        <>
+            {/* <h2>List of Books</h2>
+            <BookList /> */}
+
+            {/* <MyButton />
+            <MyButton /> */}
+
+            <ProductList />
+        </>
+    );
 }
 
 export default App;
